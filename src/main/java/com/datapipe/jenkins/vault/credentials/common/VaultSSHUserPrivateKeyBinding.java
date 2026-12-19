@@ -44,6 +44,18 @@ public class VaultSSHUserPrivateKeyBinding extends
         this.passphraseVariable = defaultIfBlank(passphraseVariable, DEFAULT_PASSPHRASE_VARIABLE);
     }
 
+    public String getUsernameVariable() {
+        return usernameVariable;
+    }
+
+    public String getPrivateKeyVariable() {
+        return privateKeyVariable;
+    }
+
+    public String getPassphraseVariable() {
+        return passphraseVariable;
+    }
+
     @Override
     protected Class<VaultSSHUserPrivateKey> type() {
         return VaultSSHUserPrivateKey.class;
